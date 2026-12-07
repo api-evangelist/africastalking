@@ -91,6 +91,35 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Africa's Talking Agentic Access](https://apis.io/agentic-access/africastalking/africastalking-agentic-access/)
 
+#### JSON Schema (18)
+
+The data models the API reads and writes.
+
+- [CheckoutTokenResponse](https://apis.io/schemas/africastalking/africastalking-checkout-token-response/)
+- [FetchMessagesResponse](https://apis.io/schemas/africastalking/africastalking-fetch-messages-response/)
+- [MakeCallRequest](https://apis.io/schemas/africastalking/africastalking-make-call-request/)
+- [MakeCallResponse](https://apis.io/schemas/africastalking/africastalking-make-call-response/)
+- [MobileB2BRequest](https://apis.io/schemas/africastalking/africastalking-mobile-b2-brequest/)
+- [MobileB2BResponse](https://apis.io/schemas/africastalking/africastalking-mobile-b2-bresponse/)
+- [MobileB2CRequest](https://apis.io/schemas/africastalking/africastalking-mobile-b2-crequest/)
+- [MobileB2CResponse](https://apis.io/schemas/africastalking/africastalking-mobile-b2-cresponse/)
+- [MobileCheckoutRequest](https://apis.io/schemas/africastalking/africastalking-mobile-checkout-request/)
+- [MobileCheckoutResponse](https://apis.io/schemas/africastalking/africastalking-mobile-checkout-response/)
+- [MobileDataRequest](https://apis.io/schemas/africastalking/africastalking-mobile-data-request/)
+- [MobileDataResponse](https://apis.io/schemas/africastalking/africastalking-mobile-data-response/)
+- [SendAirtimeRequest](https://apis.io/schemas/africastalking/africastalking-send-airtime-request/)
+- [SendAirtimeResponse](https://apis.io/schemas/africastalking/africastalking-send-airtime-response/)
+- [SendMessageRequest](https://apis.io/schemas/africastalking/africastalking-send-message-request/)
+- [SendMessageResponse](https://apis.io/schemas/africastalking/africastalking-send-message-response/)
+- [SubscriptionRequest](https://apis.io/schemas/africastalking/africastalking-subscription-request/)
+- [SubscriptionResponse](https://apis.io/schemas/africastalking/africastalking-subscription-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Africastalking Context](https://apis.io/jsonld/africastalking/africastalking-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -140,23 +169,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://africastalking.com)
 - [Documentation](https://developers.africastalking.com)
+- [Getting started](http://help.africastalking.com/en/articles/2443414-getting-started-on-africa-s-talking)
+- [Pricing](https://africastalking.com/pricing)
+- [Support](http://help.africastalking.com/)
 - [Blog](https://africastalking.com/blog)
+- [Terms of service](https://africastalking.com/terms_of_service)
+- [Privacy policy](https://africastalking.com/privacy_policy)
 - [GitHub](https://github.com/AfricasTalkingLtd)
+- [Status](https://status.africastalking.com/)
 
 ## API Evangelist rating
 
-**Kin Score 22.7** — emerging · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 21.9** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 48.0 |
-| Contract governance | 13.6 |
-| Operational transparency | 11.9 |
+| Contract governance | 0.0 |
+| Operational transparency | 10.5 |
 | Developer ergonomics | 15.5 |
-| Access clarity | 4.3 |
+| Access clarity | 5.3 |
 
-**Agent readiness 22.7** — agent-aware
+**Agent readiness 22.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -172,7 +207,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -181,12 +216,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 5.0** — Telecommunications
+**Regulatory alignment 10.0** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/africastalking/](https://apis.io/providers/africastalking/).
 
